@@ -1,0 +1,10 @@
+<div class="container" *ngIf="task">
+  <h2>Task Details</h2>
+  <p><strong>Title:</strong> {{ task.title }}</p>
+  <p><strong>Description:</strong> {{ task.description }}</p>
+  <p><strong>Due Date:</strong> {{ task.dueDate }}</p>
+  <p><strong>Status:</strong> {{ task.status }}</p>
+  <p><strong>Priority:</strong> {{ task.priority }}</p>
+
+  <button class="back-btn" (click)="back()">Back</button>
+</div>

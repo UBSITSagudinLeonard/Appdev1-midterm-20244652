@@ -1,0 +1,29 @@
+<div class="container">
+  <h2>{{ isEdit ? 'Edit Task' : 'Add New Task' }}</h2>
+  <form (ngSubmit)="submit()">
+    <label>Title</label>
+    <input type="text" [(ngModel)]="task.title" name="title" required />
+
+    <label>Description</label>
+    <textarea [(ngModel)]="task.description" name="description" rows="3"></textarea>
+
+    <label>Due Date</label>
+    <input type="date" [(ngModel)]="task.dueDate" name="dueDate" required />
+
+    <label>Status</label>
+    <select [(ngModel)]="task.status" name="status">
+      <option value="Pending">Pending</option>
+      <option value="In Progress">In Progress</option>
+      <option value="Completed">Completed</option>
+    </select>
+
+    <label>Priority</label>
+    <select [(ngModel)]="task.priority" name="priority">
+      <option value="Low">Low</option>
+      <option value="Medium">Medium</option>
+      <option value="High">High</option>
+    </select>
+
+    <button class="add-btn" type="submit">{{ isEdit ? 'Update Task' : 'Add Task' }}</button>
+  </form>
+</div>
